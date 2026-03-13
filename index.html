@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gurisa Almacén</title>
+
+<style>
+
+body{
+margin:0;
+font-family:system-ui,-apple-system,Segoe UI,Roboto;
+color:#1c2e44;
+background:#ffffff;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 70px;
+border-bottom:1px solid #e5e9ef;
+}
+
+.logo{
+display:flex;
+align-items:center;
+font-weight:600;
+font-size:20px;
+color:#183a66;
+}
+
+.logo span{
+font-size:24px;
+margin-right:10px;
+}
+
+nav a{
+margin-left:28px;
+text-decoration:none;
+color:#183a66;
+font-size:15px;
+}
+
+/* HERO */
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+min-height:80vh;
+}
+
+.hero-text{
+display:flex;
+flex-direction:column;
+justify-content:center;
+padding:90px;
+background:#f4f7fb;
+}
+
+.hero-text h2{
+font-size:52px;
+margin-bottom:10px;
+color:#183a66;
+}
+
+.hero-sub{
+font-size:22px;
+color:#4b5c70;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:18px;
+max-width:430px;
+line-height:1.7;
+color:#4b5c70;
+}
+
+.hero-img{
+background-image:url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+background-size:cover;
+background-position:center;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+padding:100px 90px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.about h3{
+font-size:32px;
+color:#183a66;
+margin-bottom:10px;
+}
+
+.about p{
+font-size:17px;
+line-height:1.7;
+color:#4b5c70;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:80px 90px;
+}
+
+.gallery img{
+width:100%;
+border-radius:8px;
+}
+
+/* HOURS */
+
+.hours{
+padding:110px 90px;
+background:#f4f7fb;
+text-align:center;
+}
+
+.hours h3{
+font-size:36px;
+margin-bottom:40px;
+color:#183a66;
+}
+
+.hours-grid{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.hour-card{
+background:white;
+padding:40px 50px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+min-width:240px;
+}
+
+.hour-card strong{
+font-size:20px;
+display:block;
+margin-bottom:10px;
+color:#183a66;
+}
+
+.hour-card p{
+font-size:26px;
+font-weight:600;
+color:#1c2e44;
+}
+
+/* CONTACT */
+
+.contact{
+padding:100px 90px;
+}
+
+.contact h3{
+font-size:32px;
+color:#183a66;
+margin-bottom:20px;
+}
+
+.contact a{
+display:block;
+margin-bottom:12px;
+text-decoration:none;
+color:#183a66;
+font-size:16px;
+}
+
+/* FOOTER */
+
+footer{
+background:#183a66;
+color:white;
+padding:35px 70px;
+margin-top:50px;
+display:flex;
+justify-content:space-between;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+<span>☕</span> Gurisa Almacén
+</div>
+
+<div>
+
+<a href="#cafe">Café</a>
+<a href="#horarios">Horarios</a>
+<a href="#contacto">Contacto</a>
+
+</div>
+
+</nav>
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h2>Gurisa</h2>
+<div class="hero-sub">Un espacio para disfrutar</div>
+
+<p>
+Un espacio tranquilo en Blanes y Chaná donde
+el café, la repostería artesanal y el ritmo
+del barrio invitan a hacer una pausa.
+</p>
+
+</div>
+
+<div class="hero-img"></div>
+
+</section>
+
+
+<section class="about" id="cafe">
+
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+
+<div>
+
+<h3>Café y productos artesanales</h3>
+
+<p>
+Gurisa Almacén es un pequeño café de barrio
+pensado como punto de encuentro.
+Un lugar simple para disfrutar café,
+repostería casera y momentos tranquilos
+durante la tarde.
+</p>
+
+</div>
+
+</section>
+
+
+<section class="gallery">
+
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+<img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0">
+<img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571">
+
+</section>
+
+
+<section class="hours" id="horarios">
+
+<h3>Horarios</h3>
+
+<div class="hours-grid">
+
+<div class="hour-card">
+
+<strong>Martes a Viernes</strong>
+<p>15:00 — 20:00</p>
+
+</div>
+
+<div class="hour-card">
+
+<strong>Sábados</strong>
+<p>10:00 — 13:00</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contacto">
+
+<h3>Contacto</h3>
+
+<a href="https://instagram.com/gurisa.almacen">
+Instagram
+</a>
+
+<a href="mailto:contacto@gurisaalmacen.com">
+contacto@gurisaalmacen.com
+</a>
+
+</section>
+
+
+<footer>
+
+<p>Blanes y Chaná — Montevideo</p>
+
+<p>© Gurisa Almacén</p>
+
+</footer>
+
+</body>
+
+</html>
